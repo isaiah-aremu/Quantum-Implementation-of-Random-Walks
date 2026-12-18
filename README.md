@@ -2,7 +2,7 @@
 
 Code accompanying
 
-> I. A. Aremu and R. Sweke, *Quantum music via quantum Markov chains: coined and Szegedy quantum walks on musical graphs*, submitted to the Journal of the Nigerian Mathematical Society (special issue in honour of Emeritus Professor E. O. Ayoola).
+> I. A. Aremu *Quantum music via quantum Markov chains: coined and Szegedy quantum walks on musical graphs*, submitted to the Journal of the Nigerian Mathematical Society (special issue in honour of Emeritus Professor E. O. Ayoola).
 
 The work grew out of an MSc project at AIMS South Africa (2025).
 
